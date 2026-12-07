@@ -6,7 +6,7 @@
 <title>Clean &amp; Settle Ltd | Domestic, Domiciliary, Office &amp; Community Cleaning in Sheffield</title>
 <meta name="description" content="Clean &amp; Settle Ltd offers reliable domestic, domiciliary, office, community centre, place of worship and end-of-tenancy cleaning across Sheffield, South Yorkshire. Free, no-obligation quotes.">
 <link rel="canonical" href="https://cleanandsettle.com/">
-<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="icon" type="image/png" href="images/logo.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Clean &amp; Settle Ltd | Cleaning Services in Sheffield">
 <meta property="og:description" content="Domestic, domiciliary, office, community and place of worship cleaning across Sheffield. A Cleaner Space. A Better Start.">
@@ -16,122 +16,223 @@
 <meta name="theme-color" content="#005F6B">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":["LocalBusiness","HomeAndConstructionBusiness"],"name":"Clean & Settle Ltd","description":"Domestic, domiciliary, office, community centre, place of worship and end-of-tenancy cleaning in Sheffield, South Yorkshire.","url":"https://cleanandsettle.com/","logo":"https://cleanandsettle.com/images/logo.png","image":"https://cleanandsettle.com/images/logo.png","telephone":"+447471674885","email":"support@cleanandsettle.com","slogan":"A Cleaner Space. A Better Start.","address":{"@type":"PostalAddress","streetAddress":"99 Carlisle Street East","addressLocality":"Sheffield","addressRegion":"South Yorkshire","postalCode":"S4 7QN","addressCountry":"GB"},"areaServed":{"@type":"City","name":"Sheffield"},"priceRange":"Free quotes","hasOfferCatalog":{"@type":"OfferCatalog","name":"Cleaning services","itemListElement":["Domestic Cleaning","Domiciliary Cleaning","Office & Commercial Cleaning","Community Centre & Hall Cleaning","Place of Worship Cleaning","Deep & End-of-Tenancy Cleaning"].map(n=>({"@type":"Offer","itemOffered":{"@type":"Service","name":n}}))}}
 </script>
 <style>
-:root{--teal:#005F6B;--navy:#062654;--green:#1FA37A;--plum:#5A3A52;--mist:#EAF3FC;--off:#F8FAFC;--ink:#1E293B;--line:#D5E2EE}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;font:400 1rem/1.65 Inter,system-ui,sans-serif;color:var(--ink);background:#fff}
-h1,h2,h3{font-family:'Plus Jakarta Sans',Inter,sans-serif;color:var(--navy);line-height:1.15;margin:0 0 .6em;letter-spacing:-.01em}
-h1{font-size:clamp(2.2rem,6vw,3.9rem);font-weight:800}
-h2{font-size:clamp(1.7rem,3.6vw,2.4rem);font-weight:800}
-h3{font-size:1.2rem;font-weight:700}
-p{margin:0 0 1em;max-width:62ch}
-a{color:var(--teal)}
-:focus-visible{outline:3px solid var(--green);outline-offset:3px}
-.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
-.icon{width:1.5em;height:1.5em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.5rem;border-radius:6px;font:700 1rem 'Plus Jakarta Sans',sans-serif;text-decoration:none;border:2px solid var(--teal);background:var(--teal);color:#fff;cursor:pointer;transition:background .2s,color .2s}
-.btn:hover{background:var(--navy);border-color:var(--navy)}
-.btn.alt{background:transparent;color:var(--navy);border-color:var(--navy)}
-.btn.alt:hover{background:var(--navy);color:#fff}
-.dash{display:block;height:3px;width:110px;margin:0 0 1.4rem;background:repeating-linear-gradient(90deg,var(--green) 0 18px,transparent 18px 28px)}
-/* header */
-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;gap:1.2rem;min-height:68px}
-.brand{display:flex;align-items:center;text-decoration:none;margin-right:auto}
-.brand img{height:42px;width:auto;display:block}
-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
-nav a{color:var(--navy);font-weight:600;text-decoration:none;font-size:.95rem}
-nav a:hover{color:var(--teal)}
-.tel{display:flex;align-items:center;gap:.4rem;font-weight:700;color:var(--navy);text-decoration:none;white-space:nowrap}
-.bar .btn{padding:.6rem 1.1rem;font-size:.92rem}
-.menu{display:none;background:none;border:2px solid var(--navy);border-radius:6px;padding:.4rem;color:var(--navy);cursor:pointer}
-@media(max-width:960px){
- .menu{display:block}
- nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:1rem 1.25rem}
- nav.open{display:block}
- nav ul{flex-direction:column;gap:.9rem}
- .bar .btn,.tel span{display:none}
+:root{
+  --teal:#005F6B;
+  --navy:#062654;
+  --green:#1FA37A;
+  --mint:#E6F7F1;
+  --mist:#EAF3FC;
+  --off:#F8FAFC;
+  --ink:#1E293B;
+  --muted:#475569;
+  --line:#D5E2EE;
+  --ease:cubic-bezier(.22,1,.36,1);
 }
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{margin:0;font:400 1rem/1.65 Inter,system-ui,-apple-system,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+h1,h2,h3{font-family:'Plus Jakarta Sans',Inter,sans-serif;color:var(--navy);line-height:1.15;margin:0 0 .6em;letter-spacing:-.015em}
+h1{font-size:clamp(2.1rem,5.5vw,3.75rem);font-weight:800}
+h2{font-size:clamp(1.65rem,3.4vw,2.35rem);font-weight:800}
+h3{font-size:1.18rem;font-weight:700}
+p{margin:0 0 1em;max-width:62ch}
+a{color:var(--teal);transition:color .2s var(--ease)}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.wrap{width:min(1140px,100% - 2.2rem);margin-inline:auto}
+.icon{width:1.45em;height:1.45em;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.85rem 1.45rem;border-radius:8px;
+  font:700 .98rem 'Plus Jakarta Sans',sans-serif;text-decoration:none;
+  border:2px solid var(--teal);background:var(--teal);color:#fff;cursor:pointer;
+  transition:transform .25s var(--ease),background .25s var(--ease),border-color .25s var(--ease),color .25s var(--ease),box-shadow .25s var(--ease);
+  box-shadow:0 8px 20px -12px rgba(0,95,107,.65);
+}
+.btn:hover{transform:translateY(-2px);background:var(--navy);border-color:var(--navy);box-shadow:0 12px 24px -12px rgba(6,38,84,.55)}
+.btn:active{transform:translateY(0)}
+.btn.alt{background:rgba(255,255,255,.85);color:var(--navy);border-color:var(--navy);box-shadow:none}
+.btn.alt:hover{background:var(--navy);color:#fff}
+.dash{display:block;height:3px;width:112px;margin:0 0 1.4rem;border-radius:999px;background:repeating-linear-gradient(90deg,var(--green) 0 18px,transparent 18px 28px)}
+
+/* header & logo */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:1.1rem;min-height:74px}
+.brand{display:inline-flex;align-items:center;gap:.55rem;text-decoration:none;margin-right:auto;padding:.2rem 0}
+.brand img{height:52px;width:auto;max-width:220px;object-fit:contain;display:block;transition:transform .25s var(--ease)}
+.brand:hover img{transform:scale(1.02)}
+.brand-fallback{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:1.05rem;color:var(--navy)}
+
+nav ul{display:flex;gap:1.35rem;list-style:none;margin:0;padding:0}
+nav a{position:relative;color:var(--navy);font-weight:600;text-decoration:none;font-size:.94rem;padding:.25rem 0}
+nav a::after{content:"";position:absolute;left:0;bottom:-2px;width:100%;height:2px;background:var(--green);transform:scaleX(0);transform-origin:right;transition:transform .25s var(--ease)}
+nav a:hover{color:var(--teal)}
+nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.tel{display:flex;align-items:center;gap:.4rem;font-weight:700;color:var(--navy);text-decoration:none;white-space:nowrap;font-size:.92rem}
+.tel:hover{color:var(--teal)}
+.bar .btn{padding:.62rem 1.05rem;font-size:.9rem}
+.menu{display:none;background:#fff;border:2px solid var(--navy);border-radius:8px;padding:.42rem;color:var(--navy);cursor:pointer}
+
+@media(max-width:1020px){
+  .menu{display:inline-flex;align-items:center;justify-content:center}
+  nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px -18px rgba(6,38,84,.25);
+    max-height:0;opacity:0;overflow:hidden;padding:0 1.25rem;
+    transition:max-height .32s var(--ease),opacity .25s var(--ease),padding .32s var(--ease);
+  }
+  nav.open{max-height:320px;opacity:1;padding:1rem 1.25rem}
+  nav ul{flex-direction:column;gap:.85rem}
+  .bar .btn,.tel span{display:none}
+}
+
 /* hero */
-.hero{position:relative;overflow:hidden;background:linear-gradient(115deg,#fff 0 56%,var(--mist) 56% 100%)}
-.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center;padding:clamp(3rem,8vw,6rem) 0}
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(118deg,#fff 0 55%,var(--mist) 55% 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:2.8rem;align-items:center;padding:clamp(2.8rem,7vw,5.2rem) 0}
 .hero h1 .t{color:var(--teal)}
-.tag{font:700 1.05rem 'Plus Jakarta Sans',sans-serif;letter-spacing:.14em;color:var(--teal);margin:0 0 1rem}
-.hero .lead{font-size:1.15rem;color:#334155}
-.ctas{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.6rem}
-.panel{background:#fff;border:1px solid var(--line);border-left:6px solid var(--green);border-radius:8px;padding:1.6rem;box-shadow:0 18px 40px -22px rgba(6,38,84,.35)}
+.tag{
+  display:inline-block;font:700 .88rem 'Plus Jakarta Sans',sans-serif;
+  letter-spacing:.13em;text-transform:uppercase;color:var(--teal);
+  background:var(--mint);padding:.35rem .75rem;border-radius:999px;margin:0 0 1rem;
+}
+.hero .lead{font-size:1.1rem;color:var(--muted)}
+.ctas{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.5rem}
+.panel{
+  background:#fff;border:1px solid var(--line);border-left:6px solid var(--green);
+  border-radius:12px;padding:1.6rem;
+  box-shadow:0 20px 42px -24px rgba(6,38,84,.32);
+  transition:transform .3s var(--ease),box-shadow .3s var(--ease);
+}
+.panel:hover{transform:translateY(-3px);box-shadow:0 24px 46px -22px rgba(6,38,84,.36)}
 .panel h2{font-size:1.15rem;margin-bottom:1rem}
 .panel ul{list-style:none;margin:0;padding:0;display:grid;gap:.85rem}
 .panel li{display:flex;gap:.8rem;align-items:center;font-weight:600;color:var(--navy)}
-.panel li .icon{color:var(--teal);width:1.9em;height:1.9em}
-@media(max-width:860px){.hero{background:var(--off)}.hero .wrap{grid-template-columns:1fr}}
-/* sections */
-section{padding:clamp(3.5rem,8vw,5.5rem) 0}
+.panel li .icon{color:var(--teal);width:1.75em;height:1.75em}
+@media(max-width:860px){.hero{background:linear-gradient(180deg,#fff 0%,var(--off) 100%)}.hero .wrap{grid-template-columns:1fr}}
+
+/* sections & service cards with images */
+section{padding:clamp(3.2rem,7vw,5rem) 0}
 .off{background:var(--off)}
-.intro{margin-bottom:2.4rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:1.4rem}
-.card{background:#fff;border:1px solid var(--line);border-top:5px solid var(--navy);border-radius:8px;padding:1.6rem}
+.intro{margin-bottom:2.2rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(295px,1fr));gap:1.5rem}
+.card{
+  display:flex;flex-direction:column;overflow:hidden;
+  background:#fff;border:1px solid var(--line);border-top:5px solid var(--navy);
+  border-radius:12px;box-shadow:0 10px 26px -20px rgba(6,38,84,.28);
+  transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .3s var(--ease);
+}
 .card:nth-child(even){border-top-color:var(--teal)}
-.card .icon{width:2.4em;height:2.4em;color:var(--teal);margin-bottom:.8rem}
-.card p{color:#475569;font-size:.96rem}
-.card ul{margin:0;padding-left:1.1rem;font-size:.95rem;color:#334155}
-.card li{margin:.2rem 0}
+.card:hover{transform:translateY(-5px);box-shadow:0 22px 38px -20px rgba(6,38,84,.34)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--mist)}
+.card-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s var(--ease)}
+.card:hover .card-media img{transform:scale(1.04)}
+.card-body{padding:1.4rem 1.5rem 1.6rem;display:flex;flex-direction:column;flex:1}
+.card-head{display:flex;align-items:center;gap:.6rem;margin-bottom:.45rem}
+.card-head .icon{width:1.45em;height:1.45em;color:var(--teal)}
+.card h3{margin:0}
+.card p{color:var(--muted);font-size:.95rem;margin:.5rem 0 .85rem}
+.card ul{margin:auto 0 0;padding-left:1.15rem;font-size:.92rem;color:#334155}
+.card li{margin:.28rem 0}
+
 /* care */
-.care{background:var(--navy);color:#DCE7F5}
+.care{background:linear-gradient(160deg,var(--navy) 0%,#082F66 100%);color:#DCE7F5}
 .care h2,.care h3{color:#fff}
 .care .dash{background:repeating-linear-gradient(90deg,#4FD1A5 0 18px,transparent 18px 28px)}
 .care p{color:#DCE7F5}
-.care .cols{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+.care .cols{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:start}
 .pts{display:grid;gap:1.1rem}
-.pt{display:flex;gap:.9rem;background:rgba(255,255,255,.07);border-radius:8px;padding:1.1rem 1.2rem}
-.pt .icon{color:#4FD1A5;width:2em;height:2em}
-.pt h3{font-size:1.05rem;margin:0 0 .2rem}
+.pt{
+  display:flex;gap:.95rem;align-items:flex-start;
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);
+  border-radius:10px;padding:1.15rem 1.25rem;
+  transition:transform .28s var(--ease),background .28s var(--ease);
+}
+.pt:hover{transform:translateX(4px);background:rgba(255,255,255,.11)}
+.pt .icon{color:#4FD1A5;width:1.85em;height:1.85em;margin-top:.1rem}
+.pt h3{font-size:1.05rem;margin:0 0 .25rem}
 .pt p{margin:0;font-size:.93rem}
 @media(max-width:860px){.care .cols{grid-template-columns:1fr}}
+
 /* flexible */
-.flex .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
-.flex ul{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
-.flex li{display:flex;gap:.7rem;align-items:center;font-weight:500}
+.flex .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:2.6rem;align-items:center}
+.flex ul{list-style:none;padding:0;margin:0;display:grid;gap:.75rem}
+.flex li{display:flex;gap:.7rem;align-items:center;font-weight:500;color:var(--navy)}
 .flex li .icon{color:var(--green);width:1.3em;height:1.3em;stroke-width:2.4}
-.reg{background:var(--mist);border-left:6px solid var(--teal);border-radius:8px;padding:1.6rem}
-.reg h3{margin-bottom:.4rem}
+.reg{
+  background:linear-gradient(145deg,var(--mist) 0%,var(--mint) 100%);
+  border:1px solid var(--line);border-left:6px solid var(--teal);
+  border-radius:12px;padding:1.75rem;box-shadow:0 14px 30px -22px rgba(6,38,84,.3);
+}
+.reg h3{margin-bottom:.45rem}
 @media(max-width:860px){.flex .wrap{grid-template-columns:1fr}}
+
 /* areas */
-.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0 1.6rem;padding:0;list-style:none}
-.chips li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;font-weight:500;font-size:.94rem;color:var(--navy)}
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin:1rem 0 1.5rem;padding:0;list-style:none}
+.chips li{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.38rem .95rem;font-weight:500;font-size:.92rem;color:var(--navy);
+  transition:transform .2s var(--ease),border-color .2s var(--ease),background .2s var(--ease);
+}
+.chips li:hover{transform:translateY(-2px);border-color:var(--teal);background:var(--off)}
 .chips.pc li{background:var(--mist);font-weight:600}
+
 /* quote */
-.quote .cols{display:grid;grid-template-columns:.8fr 1.2fr;gap:3rem;align-items:start}
-.contact{display:grid;gap:1.1rem;margin-top:1.6rem}
+.quote .cols{display:grid;grid-template-columns:.82fr 1.18fr;gap:2.8rem;align-items:start}
+.contact{display:grid;gap:1.1rem;margin-top:1.5rem}
 .contact a,.contact div{display:flex;gap:.9rem;align-items:center;color:var(--navy);font-weight:600;text-decoration:none}
-.contact .ic{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;flex:none}
+.contact a:hover{color:var(--teal)}
+.contact .ic{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;flex:none;transition:transform .25s var(--ease),background .25s var(--ease)}
+.contact a:hover .ic{transform:scale(1.06);background:var(--teal)}
 .contact small{display:block;font-weight:400;color:#64748B;font-size:.82rem}
-form{background:#fff;border:1px solid var(--line);border-radius:10px;padding:clamp(1.3rem,3vw,2rem);box-shadow:0 18px 40px -26px rgba(6,38,84,.4)}
+form{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:clamp(1.3rem,3vw,2rem);box-shadow:0 20px 42px -26px rgba(6,38,84,.36);
+}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 label{display:block;font-weight:600;font-size:.9rem;color:var(--navy);margin-bottom:1rem}
-input,select,textarea{display:block;width:100%;margin-top:.35rem;padding:.75rem .9rem;font:inherit;color:var(--ink);background:var(--off);border:1.5px solid #B8C8D8;border-radius:6px}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(31,163,122,.25)}
-textarea{min-height:130px;resize:vertical}
-form .btn{width:100%;justify-content:center;font-size:1.05rem}
+input,select,textarea{
+  display:block;width:100%;margin-top:.35rem;padding:.75rem .9rem;
+  font:inherit;color:var(--ink);background:var(--off);
+  border:1.5px solid #B8C8D8;border-radius:8px;
+  transition:border-color .2s var(--ease),box-shadow .2s var(--ease),background .2s var(--ease);
+}
+input:focus,select:focus,textarea:focus{outline:none;background:#fff;border-color:var(--teal);box-shadow:0 0 0 3px rgba(31,163,122,.22)}
+textarea{min-height:125px;resize:vertical}
+form .btn{width:100%;font-size:1.02rem}
 .note{font-size:.85rem;color:#64748B;margin:.9rem 0 0}
 @media(max-width:860px){.quote .cols,.row{grid-template-columns:1fr}}
+
+/* scroll reveal transitions */
+[data-reveal]{opacity:0;transform:translateY(18px);transition:opacity .55s var(--ease),transform .55s var(--ease)}
+[data-reveal].is-visible{opacity:1;transform:translateY(0)}
+
 /* footer */
 footer{background:#041A3B;color:#B9C8DD;padding:3rem 0 1.5rem;font-size:.93rem}
 footer .top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
 footer h3{color:#fff;font-size:1rem}
 footer a{color:#B9C8DD;text-decoration:none}
 footer a:hover{color:#fff;text-decoration:underline}
-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
 footer .fine{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.2rem;font-size:.85rem}
-.logo-box{background:#fff;display:inline-block;padding:.5rem .8rem;border-radius:6px;margin-bottom:1rem}
-.logo-box img{height:38px;display:block}
+.logo-box{background:#fff;display:inline-flex;align-items:center;padding:.5rem .85rem;border-radius:8px;margin-bottom:1rem}
+.logo-box img{height:44px;width:auto;max-width:200px;object-fit:contain;display:block}
 @media(max-width:760px){footer .top{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  [data-reveal]{opacity:1;transform:none;transition:none}
+  *{transition:none!important;animation:none!important}
+}
 </style>
 </head>
 <body>
@@ -141,7 +242,6 @@ footer .fine{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-
 <symbol id="i-office" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 011-1h4a1 1 0 011 1v2M3 13h18"/></symbol>
 <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15.5 14.3c3 0 5.5 2 5.5 5.2"/></symbol>
 <symbol id="i-mosque" viewBox="0 0 24 24"><path d="M12 2a2.5 2.5 0 101.5 4.4A3 3 0 1112 2zM5 21v-8a7 7 0 0114 0v8M10 21v-4a2 2 0 014 0v4M3 21h18"/></symbol>
-<symbol id="i-spark" viewBox="0 0 24 24"><path d="M10 3l1.8 5.2L17 10l-5.2 1.8L10 17l-1.8-5.2L3 10l5.2-1.8zM18 14l.9 2.1 2.1.9-2.1.9L18 20l-.9-2.1-2.1-.9 2.1-.9z"/></symbol>
 <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></symbol>
 <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
 <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
@@ -154,7 +254,10 @@ footer .fine{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-
 
 <header>
  <div class="wrap bar">
-  <a class="brand" href="#top" aria-label="Clean &amp; Settle Ltd, home"><img src="images/logo.png" alt="Clean &amp; Settle Ltd" width="140" height="42"></a>
+  <a class="brand" href="#top" aria-label="Clean &amp; Settle Ltd, home">
+   <img src="images/logo.png" alt="Clean &amp; Settle Ltd" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'">
+   <span class="brand-fallback" style="display:none">Clean &amp; Settle Ltd</span>
+  </a>
   <nav id="nav" aria-label="Main">
    <ul>
     <li><a href="#services">Services</a></li>
@@ -163,31 +266,31 @@ footer .fine{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-
     <li><a href="#quote">Quote Form</a></li>
    </ul>
   </nav>
-  <a class="tel" href="tel:+447471674885"><svg class="icon"><use href="#i-phone"/></svg><span>+44 7471 674885</span></a>
+  <a class="tel" href="tel:+447471674885"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span>+44 7471 674885</span></a>
   <a class="btn" href="#quote">Get a Free Quote</a>
-  <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg class="icon"><use href="#i-menu"/></svg></button>
+  <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
  </div>
 </header>
 
 <main id="top">
  <section class="hero" style="padding:0">
   <div class="wrap">
-   <div>
+   <div data-reveal>
     <p class="tag">A Cleaner Space. A Better Start.</p>
     <h1>Professional cleaning for <span class="t">every space</span> in Sheffield.</h1>
     <p class="lead">From homes and shared buildings to offices, community halls and places of worship, Clean &amp; Settle Ltd provides reliable, flexible cleaning tailored to your requirements.</p>
     <div class="ctas">
      <a class="btn" href="#quote">Get a Free Quote</a>
-     <a class="btn alt" href="tel:+447471674885"><svg class="icon"><use href="#i-phone"/></svg>Call Us Now</a>
+     <a class="btn alt" href="tel:+447471674885"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call Us Now</a>
     </div>
    </div>
-   <aside class="panel" aria-label="Who we clean for">
+   <aside class="panel" aria-label="Who we clean for" data-reveal>
     <h2>Reliable cleaning across Sheffield for:</h2>
     <ul>
-     <li><svg class="icon"><use href="#i-home"/></svg>Domestic properties</li>
-     <li><svg class="icon"><use href="#i-people"/></svg>Communal areas and residential buildings</li>
-     <li><svg class="icon"><use href="#i-mosque"/></svg>Religious places and community centres</li>
-     <li><svg class="icon"><use href="#i-office"/></svg>Offices, shops and commercial premises</li>
+     <li><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg>Domestic properties</li>
+     <li><svg class="icon" aria-hidden="true"><use href="#i-people"/></svg>Communal areas and residential buildings</li>
+     <li><svg class="icon" aria-hidden="true"><use href="#i-mosque"/></svg>Religious places and community centres</li>
+     <li><svg class="icon" aria-hidden="true"><use href="#i-office"/></svg>Offices, shops and commercial premises</li>
     </ul>
    </aside>
   </div>
@@ -195,68 +298,109 @@ footer .fine{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-
 
  <section id="services">
   <div class="wrap">
-   <div class="intro">
+   <div class="intro" data-reveal>
     <h2>Our cleaning services</h2><span class="dash"></span>
     <p>Whatever the space, we tailor the clean to you. Every enquiry gets a free, no-obligation quote.</p>
    </div>
    <div class="grid">
-    <article class="card"><svg class="icon"><use href="#i-home"/></svg>
-     <h3>General &amp; regular domestic cleaning</h3>
-     <p>For houses, flats and residential properties.</p>
-     <ul><li>Kitchen and bathroom cleaning</li><li>Dusting and surface wiping</li><li>Vacuuming and floor mopping</li><li>General household cleaning</li><li>Regular weekly or fortnightly cleaning</li><li>One-off cleaning</li></ul></article>
-    <article class="card"><svg class="icon"><use href="#i-heart"/></svg>
-     <h3>Domiciliary cleaning</h3>
-     <p>Respectful, reliable home cleaning supporting elderly, disabled or homebound people in Sheffield, so they can stay comfortable in their own home.</p>
-     <ul><li>Regular visits at times that suit you</li><li>Discreet, courteous and friendly service</li><li>Arranged around your routine and needs</li></ul></article>
-    <article class="card"><svg class="icon"><use href="#i-office"/></svg>
-     <h3>Office &amp; commercial cleaning</h3>
-     <p>For businesses and workplaces, including clinics, studios and shops.</p>
-     <ul><li>Office cleaning</li><li>Shops and retail premises</li><li>Desks and shared workspaces</li><li>Staff rooms and common areas</li><li>Washrooms and floors</li></ul></article>
-    <article class="card"><svg class="icon"><use href="#i-people"/></svg>
-     <h3>Community centres &amp; halls</h3>
-     <p>For community hubs, clubs and shared spaces, and for shared residential and managed buildings.</p>
-     <ul><li>Community centres and halls</li><li>Communal hallways and corridors</li><li>Staircases and entrance areas</li><li>Shared kitchens and facilities</li></ul></article>
-    <article class="card"><svg class="icon"><use href="#i-mosque"/></svg>
-     <h3>Religious places of worship</h3>
-     <p>Respectful, reliable cleaning with scheduling tailored around prayer and services.</p>
-     <ul><li>Mosques</li><li>Churches</li><li>Temples</li><li>Prayer and community halls</li><li>Shared facilities and common areas</li></ul></article>
-    <article class="card"><svg class="icon"><use href="#i-key"/></svg>
-     <h3>Deep &amp; end-of-tenancy cleaning</h3>
-     <p>A thorough clean for a fresh start: moving out, moving in, or resetting a space.</p>
-     <ul><li>Deep cleaning of homes and premises</li><li>End-of-tenancy cleaning for tenants and landlords</li><li>One-off visits, arranged to suit you</li></ul></article>
+    <article class="card" data-reveal>
+     <div class="card-media">
+      <img src="https://images.pexels.com/photos/7005296/pexels-photo-7005296.jpeg" alt="Bright, tidy living room space after domestic cleaning" loading="lazy">
+     </div>
+     <div class="card-body">
+      <div class="card-head"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg><h3>General &amp; regular domestic cleaning</h3></div>
+      <p>For houses, flats and residential properties.</p>
+      <ul><li>Kitchen and bathroom cleaning</li><li>Dusting and surface wiping</li><li>Vacuuming and floor mopping</li><li>General household cleaning</li><li>Regular weekly or fortnightly cleaning</li><li>One-off cleaning</li></ul>
+     </div>
+    </article>
+
+    <article class="card" data-reveal>
+     <div class="card-media">
+      <img src="https://images.pexels.com/photos/276724/pexels-photo-276724.jpeg" alt="Calm, comfortable home interior suited for domiciliary care cleaning" loading="lazy">
+     </div>
+     <div class="card-body">
+      <div class="card-head"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg><h3>Domiciliary cleaning</h3></div>
+      <p>Respectful, reliable home cleaning supporting elderly, disabled or homebound people in Sheffield, so they can stay comfortable in their own home.</p>
+      <ul><li>Regular visits at times that suit you</li><li>Discreet, courteous and friendly service</li><li>Arranged around your routine and needs</li></ul>
+     </div>
+    </article>
+
+    <article class="card" data-reveal>
+     <div class="card-media">
+      <img src="https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg" alt="Clean, organised commercial office workspace and meeting area" loading="lazy">
+     </div>
+     <div class="card-body">
+      <div class="card-head"><svg class="icon" aria-hidden="true"><use href="#i-office"/></svg><h3>Office &amp; commercial cleaning</h3></div>
+      <p>For businesses and workplaces, including clinics, studios and shops.</p>
+      <ul><li>Office cleaning</li><li>Shops and retail premises</li><li>Desks and shared workspaces</li><li>Staff rooms and common areas</li><li>Washrooms and floors</li></ul>
+     </div>
+    </article>
+
+    <article class="card" data-reveal>
+     <div class="card-media">
+      <img src="https://images.pexels.com/photos/12620675/pexels-photo-12620675.jpeg" alt="Spacious shared hall interior suited for community centres and communal buildings" loading="lazy">
+     </div>
+     <div class="card-body">
+      <div class="card-head"><svg class="icon" aria-hidden="true"><use href="#i-people"/></svg><h3>Community centres &amp; halls</h3></div>
+      <p>For community hubs, clubs and shared spaces, and for shared residential and managed buildings.</p>
+      <ul><li>Community centres and halls</li><li>Communal hallways and corridors</li><li>Staircases and entrance areas</li><li>Shared kitchens and facilities</li></ul>
+     </div>
+    </article>
+
+    <article class="card" data-reveal>
+     <div class="card-media">
+      <img src="https://images.pexels.com/photos/161640/cathedral-interior-architecture-church-161640.jpeg" alt="Quiet, sacred interior arches and pillars suited for religious places of worship" loading="lazy">
+     </div>
+     <div class="card-body">
+      <div class="card-head"><svg class="icon" aria-hidden="true"><use href="#i-mosque"/></svg><h3>Religious places of worship</h3></div>
+      <p>Respectful, reliable cleaning with scheduling tailored around prayer and services.</p>
+      <ul><li>Mosques</li><li>Churches</li><li>Temples</li><li>Prayer and community halls</li><li>Shared facilities and common areas</li></ul>
+     </div>
+    </article>
+
+    <article class="card" data-reveal>
+     <div class="card-media">
+      <img src="https://images.pexels.com/photos/10099294/pexels-photo-10099294.jpeg" alt="Freshly cleaned kitchen counters and cabinetry for move-in or deep clean" loading="lazy">
+     </div>
+     <div class="card-body">
+      <div class="card-head"><svg class="icon" aria-hidden="true"><use href="#i-key"/></svg><h3>Deep &amp; end-of-tenancy cleaning</h3></div>
+      <p>A thorough clean for a fresh start: moving out, moving in, or resetting a space.</p>
+      <ul><li>Deep cleaning of homes and premises</li><li>End-of-tenancy cleaning for tenants and landlords</li><li>One-off visits, arranged to suit you</li></ul>
+     </div>
+    </article>
    </div>
   </div>
  </section>
 
  <section id="care" class="care">
   <div class="wrap cols">
-   <div>
+   <div data-reveal>
     <h2>Domiciliary, community and places of worship care</h2><span class="dash"></span>
     <p>Some spaces need extra thought. Whether we are in someone's home or a place the whole community uses, we arrive on time, respect the space and the people in it, and leave it ready to use.</p>
     <p>Clean &amp; Settle Ltd is a UK registered company, registered in England &amp; Wales.</p>
     <a class="btn" style="background:#fff;color:var(--navy);border-color:#fff" href="#quote">Talk to us about your needs</a>
    </div>
-   <div class="pts">
-    <div class="pt"><svg class="icon"><use href="#i-shield"/></svg><div><h3>Trust and discretion</h3><p>Friendly, professional communication, and respect for privacy in homes and community spaces.</p></div></div>
-    <div class="pt"><svg class="icon"><use href="#i-clock"/></svg><div><h3>Reliability</h3><p>Regular, dependable visits, with scheduling tailored around your routine, services or events.</p></div></div>
-    <div class="pt"><svg class="icon"><use href="#i-heart"/></svg><div><h3>Respect for every place</h3><p>Mosques, churches, temples, halls and homes are all cleaned with care and cultural awareness.</p></div></div>
+   <div class="pts" data-reveal>
+    <div class="pt"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><div><h3>Trust and discretion</h3><p>Friendly, professional communication, and respect for privacy in homes and community spaces.</p></div></div>
+    <div class="pt"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><div><h3>Reliability</h3><p>Regular, dependable visits, with scheduling tailored around your routine, services or events.</p></div></div>
+    <div class="pt"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg><div><h3>Respect for every place</h3><p>Mosques, churches, temples, halls and homes are all cleaned with care and cultural awareness.</p></div></div>
    </div>
   </div>
  </section>
 
  <section class="flex">
   <div class="wrap">
-   <div>
+   <div data-reveal>
     <h2>Flexible cleaning, tailored to your space</h2><span class="dash"></span>
     <ul>
-     <li><svg class="icon"><use href="#i-check"/></svg>Different cleaning requirements welcome</li>
-     <li><svg class="icon"><use href="#i-check"/></svg>Flexible arrangements to discuss</li>
-     <li><svg class="icon"><use href="#i-check"/></svg>Domestic and commercial enquiries</li>
-     <li><svg class="icon"><use href="#i-check"/></svg>Serving customers throughout Sheffield</li>
-     <li><svg class="icon"><use href="#i-check"/></svg>Friendly and professional communication</li>
+     <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Different cleaning requirements welcome</li>
+     <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Flexible arrangements to discuss</li>
+     <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Domestic and commercial enquiries</li>
+     <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Serving customers throughout Sheffield</li>
+     <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Friendly and professional communication</li>
     </ul>
    </div>
-   <div class="reg">
+   <div class="reg" data-reveal>
     <h3>Need a cleaner space?</h3>
     <p>Tell us about your property or premises. Get in touch to discuss your requirements and request a free, no-obligation quote.</p>
     <a class="btn" href="#quote">Request your free quote</a>
@@ -265,7 +409,7 @@ footer .fine{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-
  </section>
 
  <section id="areas" class="off">
-  <div class="wrap">
+  <div class="wrap" data-reveal>
    <h2>Proudly serving all areas of Sheffield</h2><span class="dash"></span>
    <p>We cover Sheffield and the surrounding area, including postcodes S1 to S17.</p>
    <ul class="chips pc" aria-label="Postcodes">
@@ -280,16 +424,16 @@ footer .fine{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-
 
  <section id="quote" class="quote">
   <div class="wrap cols">
-   <div>
+   <div data-reveal>
     <h2>Get your free quote</h2><span class="dash"></span>
     <p>Tell us about your property or premises and we'll get back to you to discuss your requirements. No obligation.</p>
     <div class="contact">
-     <a href="tel:+447471674885"><span class="ic"><svg class="icon"><use href="#i-phone"/></svg></span><span><small>Call us</small>+44 7471 674885</span></a>
-     <a href="mailto:support@cleanandsettle.com"><span class="ic"><svg class="icon"><use href="#i-mail"/></svg></span><span><small>Email us</small>support@cleanandsettle.com</span></a>
-     <div><span class="ic"><svg class="icon"><use href="#i-pin"/></svg></span><span><small>Location</small>99 Carlisle Street East,<br>Sheffield, S4 7QN, South Yorkshire</span></div>
+     <a href="tel:+447471674885"><span class="ic"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span><span><small>Call us</small>+44 7471 674885</span></a>
+     <a href="mailto:support@cleanandsettle.com"><span class="ic"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span><span><small>Email us</small>support@cleanandsettle.com</span></a>
+     <div><span class="ic"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span><span><small>Location</small>99 Carlisle Street East,<br>Sheffield, S4 7QN, South Yorkshire</span></div>
     </div>
    </div>
-   <form id="qf" action="https://formsubmit.co/support@cleanandsettle.com" method="POST">
+   <form id="qf" action="https://formsubmit.co/support@cleanandsettle.com" method="POST" data-reveal>
     <input type="hidden" name="_subject" value="New Quote Request - Clean & Settle Ltd">
     <input type="hidden" name="_captcha" value="true">
     <input type="hidden" name="_replyto" value="">
@@ -322,7 +466,10 @@ footer .fine{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-
  <div class="wrap">
   <div class="top">
    <div>
-    <div class="logo-box"><img src="images/logo.png" alt="Clean &amp; Settle Ltd"></div>
+    <div class="logo-box">
+     <img src="images/logo.png" alt="Clean &amp; Settle Ltd" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'">
+     <span class="brand-fallback" style="display:none">Clean &amp; Settle Ltd</span>
+    </div>
     <p><strong style="color:#fff">Clean &amp; Settle Ltd</strong><br>Registered in England &amp; Wales.<br>Based in Sheffield, South Yorkshire.</p>
    </div>
    <div><h3>Quick links</h3>
@@ -341,6 +488,18 @@ footer .fine{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-
  n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');m.setAttribute('aria-expanded','false')}});
  var f=document.getElementById('qf');
  f.addEventListener('submit',function(){f.querySelector('[name="_replyto"]').value=f.querySelector('[name="email"]').value});
+
+ var items=document.querySelectorAll('[data-reveal]');
+ if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  var io=new IntersectionObserver(function(entries){
+   entries.forEach(function(entry){
+    if(entry.isIntersecting){entry.target.classList.add('is-visible');io.unobserve(entry.target);}
+   });
+  },{threshold:0.12,rootMargin:'0px 0px -30px 0px'});
+  items.forEach(function(el){io.observe(el);});
+ }else{
+  items.forEach(function(el){el.classList.add('is-visible');});
+ }
 })();
 </script>
 </body>
